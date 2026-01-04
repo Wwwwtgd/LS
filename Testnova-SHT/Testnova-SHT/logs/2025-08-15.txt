@@ -1,0 +1,42 @@
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+DCS USB Driver 2.0
+D:\Testnova-SHT\Testnova-SHT.exe
+08:27:24.516  [DllMain@Usbdll]			Loading Usbdll v3.6.2.0_20170330
+08:27:24.526  [ClearLogs@Usbdll]		Enter thread process.
+08:27:24.686  [OpenDevice@Usbdll]		OpenDevice succeed.
+08:27:24.766  [ClearLogs@Usbdll]		Exit thread process.
+08:27:26.196  [LoadDllBD_Load@Usbdll]		1 (63510, 95.106452)
+08:27:26.196  [LoadDllBD_Load@Usbdll]		2 (227011, 50095.106)
+08:27:26.196  [LoadDllBD_Load@Usbdll]		3 (390048, 100095.11)
+08:27:26.196  [LoadDllBD_Load@Usbdll]		4 (1691924, 500095.11)
+08:27:26.196  [LoadDllBD_Posi@Usbdll]		1 (2180882, -134.5)
+08:27:26.196  [LoadDllBD_Posi@Usbdll]		2 (2191622, 0)
+08:27:26.196  [LoadDllBD_Extn@Usbdll]		1 (-1329881, -5)
+08:27:26.196  [LoadDllBD_Extn@Usbdll]		2 (-395436, 0)
+08:27:27.198  [Send@Usbdll]			Enter thread process.
+08:27:27.198  [SetHotKey@Usbdll]		Enter thread process.
+08:27:27.198  [Notify@Usbdll]			Enter thread process.
+08:27:27.198  [Read@Usbdll]			Enter thread process.
+08:27:27.198  [InitDCS@Usbdll]			Init DCS succeed.
+08:27:27.198  [Read@Usbdll]			Read succeed.
+08:27:27.298  [OnLine@Usbdll]			Online succeed.
+08:27:27.318  [ParseIn@Usbdll]			Param. 130 is 0x40010000.
+08:27:27.858  [Send@Usbdll]			EnterFlash
+08:27:28.288  [Send@Usbdll]			ExitFlash
+08:33:24.528  [Send@Usbdll]			EnterFlash
+08:33:24.798  [Send@Usbdll]			ExitFlash
+08:33:24.848  [Read@Usbdll]			Exit thread process.
+08:33:24.848  [Notify@Usbdll]			Exit thread process.
+08:33:24.948  [Send@Usbdll]			Exit thread process.
+08:33:24.948  [OffLine@Usbdll]			Offline succeed.
+08:33:24.948  [SetHotKey@Usbdll]		Exit thread process.
+08:33:24.948  [CloseDevice@Usbdll]		CloseDevice succeed.
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+DCS USB Driver 2.0
+G:\work\tool\py\LsLsLs\Testnova-SHT (2)\Testnova-SHT\Testnova-SHT.exe
+13:11:15.092  [DllMain@Usbdll]			Loading Usbdll v3.6.2.0_20170330
+13:11:15.093  [ClearLogs@Usbdll]		Enter thread process.
+13:11:15.174  [ClearLogs@Usbdll]		Exit thread process.
+13:11:15.356  [OpenDevice@Usbdll]		OpenDevice failed.
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>

@@ -1,0 +1,15 @@
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+DCS USB Driver 2.0
+G:\work\tool\py\LsLsLs\Testnova-SHT\Testnova-SHT\Testnova-SHT.exe
+10:46:31.240  [DllMain@Usbdll]			Loading Usbdll v3.6.2.0_20170330
+10:46:31.242  [ClearLogs@Usbdll]		Enter thread process.
+10:46:31.391  [ClearLogs@Usbdll]		Exit thread process.
+10:46:31.517  [OpenDevice@Usbdll]		OpenDevice failed.
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+DCS USB Driver 2.0
+G:\work\tool\py\LsLsLs\Testnova-SHT\Testnova-SHT\Testnova-SHT.exe
+10:49:38.292  [DllMain@Usbdll]			Loading Usbdll v3.6.2.0_20170330
+10:49:38.293  [ClearLogs@Usbdll]		Enter thread process.
+10:49:38.369  [ClearLogs@Usbdll]		Exit thread process.
+10:49:38.544  [OpenDevice@Usbdll]		OpenDevice failed.

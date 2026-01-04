@@ -1,0 +1,9 @@
+12:05:51.637  [Send@Usbdll]			EnterFlash
+12:05:51.907  [Send@Usbdll]			ExitFlash
+12:05:51.967  [Read@Usbdll]			Exit thread process.
+12:05:52.057  [Send@Usbdll]			Exit thread process.
+12:05:52.437  [Notify@Usbdll]			Exit thread process.
+12:05:52.437  [OffLine@Usbdll]			Offline succeed.
+12:05:52.437  [SetHotKey@Usbdll]		Exit thread process.
+12:05:52.437  [CloseDevice@Usbdll]		CloseDevice succeed.
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>

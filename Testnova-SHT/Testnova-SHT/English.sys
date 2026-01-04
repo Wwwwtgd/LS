@@ -1,0 +1,1214 @@
+[MDIForm1]
+mnusystem=File	 	
+mnuswapuser=User shift...	
+munModifyPassWord= Edit password...	
+PopedomSet=Authorization setting...
+MnuSelectLanguage=Language
+mnuDispaly=Display Result judge		
+mnuexit=Exit
+LotParam=System	 	
+OnlineParam=Sensor shift...		
+HardWare=Hardware...	
+BD=Calibration...		
+IdentifyDir=Direction... 	
+MnuCheck=Verification...
+mnuTongzhou=Coaxiality...		
+DCSParam=DTC parameter...	
+DCSReset=Reposit DTC		
+MnuCheckFeHFeL=Arithmetic of  yield
+mnuLoadParm=Load Ctrl Parm Setup
+TestReport=Test		
+mnuNewTest=New test 	
+mnuDiscardTest=Delete test	
+mnuOldTest=Continue test 	
+ExtendExpressions=Edit standards...	
+TestProject=Edit test project...	
+ModityTestName=Rename test project...	
+ExportTestProj=Export test project	
+ImportTestProj=Import test project 	
+UnitParam=Units...	
+mnuDataModify=Data process mode... 	
+mnuTestReport=Report format...	
+ybcdsywj=Report preview 
+DateBackUp=Export user parameter		
+BackUp=Backup and Clear
+mnuQuickly=Shortcut key
+mnuStart=Run
+mnuStop=Stop
+mnuNew=New test
+mnuDel=Delete test	
+mnuMainHelp=Help	 	
+subMenuHelp=Topic
+subShowDemo=Demo		
+subMenuAbout=About...	
+mnuPasswordSetup=Register again 
+	
+subMenuShowValue0=Load		
+subMenuShowValue1=Posi.	
+subMenuShowValue2=Ext.
+subMenuShowValue3=Time
+subMenuShowValue4=Fm
+subMenuShowValue5=Stress
+subMenuShowValue6=Extend1
+subMenuShowValue7=Extend2
+subMenuShowValue8=Extend3
+subMenuShowValue9=Extend4
+subMenuShowValue10=Extend5
+subMenuShowValue11=Extend6
+SubMenuCurveRevert=CurveRevert
+SubMenuCurveSearch=View Point
+CurveSearchSpeed=Move speed
+SubCurveSearchSpeed0=Very slow
+SubCurveSearchSpeed1=Slow
+SubCurveSearchSpeed2=Middle
+SubCurveSearchSpeed3=Quickly
+SubCurveSearchSpeed4=Very quickly
+SubMenuCurveCancel=Cancel
+CharacterDot=Character Dot
+subCharacterDot0=E_Begin
+subCharacterDot1=E_End
+subCharacterDot2=Upper yield point 
+subCharacterDot3=Lower yield point 
+subCharacterDot4=Fm 
+mnuSaveAllCharacterDot=Save all characters
+mnuPhotoShortcutKeyHelp=Shortcut key for graph view 
+subCoordinateX0=Load
+subCoordinateX1=Stress
+subCoordinateX2=Time
+subCoordinateX3=Position
+subCoordinateX4=Extension
+subCoordinateX5=Strain
+subCoordinateX6=BigDeform
+subCoordinateX7=Expand1
+subCoordinateX8=Expand2
+subCoordinateX9=Expand3
+subCoordinateX10=Expand4
+subCoordinateX11=Expand5
+subCoordinateX12=Expand6 
+subCoordinateY0=Load
+subCoordinateY1=Stress
+subCoordinateY2=Time
+subCoordinateY3=Position
+subCoordinateY4=Extension
+subCoordinateY5=Strain
+subCoordinateY6=BigDeform
+subCoordinateY7=Expand1
+subCoordinateY8=Expand2
+subCoordinateY9=Expand3
+subCoordinateY10=Expand4
+subCoordinateY11=Expand5
+subCoordinateY12=Expand6 
+menFloatInt0=Automatism
+menFloatInt1=One digit
+menFloatInt2=Two digits
+menFloatInt3=Three digits
+menFloatInt4=Four digits
+menFloatInt5=Five digits
+Panels00=Point Speed
+Panels01=Point Speed
+Panels10=X.Axis
+Panels11=X.Axis
+Panels20=Y.Axis
+Panels21=Y.Axis
+Panels30=TestTime
+Panels31=TestTime
+PanelsWidth0=1200
+PanelsWidth1=800
+PanelsWidth2=800
+
+[frmMain]
+SSTab10=Input Original Param
+SSTab11=Main Curve
+SSTab12=Multi Curve
+SSTab13=SQL
+
+Tab0Label0=Test project:
+Tab0Label0Width=1510
+Tab0TestPreceptNameLeft=1860
+Tab0Label1=File name:
+Tab0Label1Width=1150
+Tab0UserSaveFileNameLeft=1860
+Tab0Command1=Show Test Parameter
+Tab0Command1Left=5220
+Tab0UserParamHighInput=Advanced input
+Tab0UserParamHighInputLeft=7020
+Tab0SelectPro=Select Sample No
+Tab0SelectProLeft=7140
+Tab0CheckAutoFlag=Auto Cal. Gauge
+Tab0CheckAutoFlagLeft=1860
+Tab0OpMode0=Original gauge(5.65)
+Tab0OpMode0Left=3705
+Tab0OpMode1=Original gauge(11.3)
+Tab0OpMode1Left=5985
+Tab0CmdEposMove=Adjust Gauge Length
+Tab0Label30=AE Gauge Length:
+
+Tab1AppCurve=Apply
+Tab1AppCurveWidth=795
+Tablsavetest=Test Report
+Tab1savetestWidth=1335
+Tab1savetestLeft=9570
+TablcmdExtendSwitch=Shift Ext.
+Tab1cmdExtendSwitchWidth=1215
+Tab1cmdExtendSwitchLeft=10940
+TablcmdUpload=Upload data
+Tab1cmdUploadWidth=1395
+Tab1cmdUploadLeft=12180
+Tab1LabelResult=ResultParam:
+Tab1chkAllowModiResultParam=Allow Modify
+Tab1CurveHightFaceRp=Display
+Tab1CurveHightFaceRt=Display
+Tab1CurveHightFaceFrame2=Method
+Tab1CurveHightFaceOption10=Graphic
+Tab1CurveHightFaceOption11=ScalLimit
+Tab1CurveHightFaceOptionRpRt0=Ext
+Tab1CurveHightFaceOptionRpRt1=Pos
+Tab1CurveHightFacechkCharacterShow0=Fm
+Tab1CurveHightFacechkCharacterShow1=E_p1
+Tab1CurveHightFacechkCharacterShow2=E_p2
+Tab1CurveHightFacechkCharacterShow3=FeH
+Tab1CurveHightFacechkCharacterShow4=FeL
+Tab1CurveHightFaceCharacterDotDepict=Description
+Tab1CurveHightFaceAutoComputeChartDoc=Auto Calculate
+Tab1CurveHightFaceFrame1=Zoom
+Tab1CurveHightFaceoptZoom0=Double
+Tab1CurveHightFaceoptZoom1=X Axis
+Tab1CurveHightFaceoptZoom2=Y Axis
+Tab1CurveHightFaceClsPicture1=Clear
+Tab1chkCompare=Curve Compare
+Tab1OptionRpRt0=Ext.
+Tab1OptionRpRt1=Pos.
+Tab1cmdPrintCurve=Print Curve
+Tab1CmdCompareCurve=Ok
+
+Tab3cmdNewQuery=New Search
+Tab3cmdViewCurve=View Curve
+Tab3cmdReportPreview=Report Preview
+Tab3ReMadeReport=ReBuild Report
+Tab3fraTP=Search form Test Project
+Tab3Label23=TestProject name:
+Tab3fraFileName=Search by File Name
+Tab3Label2=Please Input the file Name:
+Tab3cmdSFileName=Browser
+Tab3fraDate=Search by Date
+Tab3Label3=Please input date:
+Tab3Label5=From
+Tab3Label6=to
+Tab3Label1=TestProj:
+Tab3fraTestNo=Search by test Number
+Tab3Label14=Please input Test number:
+Tab3fraAdvanced1=Advance 1
+Tab3Label16=Condition 1:
+Tab3Label17=Condition 2:
+Tab3Label18=Condition 3:
+Tab3fraAdvanced2=Advance 2
+Tab3Label22=Condition 1:
+Tab3Label21=Condition 2:
+
+[frmOnline]
+frmOnlineParam=Online Parameter
+Frame1=Load cell 
+Frame2=Extensometer
+Frame4=Expanding accessory
+chkNoShow=Default
+cmdOnline=Ok
+ChkEpos=Serial Port(for use with AE)
+ChkFixture=Serial Port(for use with Fixture)
+
+[frmSpeed]
+labStressSpeed=StressSpeed
+labStrainSpeed=StrainSpeed
+lblPosiSpeed=StrokeSpeed
+cmdSendSpeed=Send
+cmdProtect=Protect
+cmdReturn=Return
+labTestPreceed=TestProcess
+Text1=Ctrl+left key  - Amplify Shift+left key - Minify Space+left key  -- Move
+Command3=Start  Pump
+Command4=Stop   Pump
+btnAEUp=Up
+btnAEStop=Stop
+btnAEDown=Down
+btnAEOn=CLose
+btnAEOff=Open
+
+[frmPassword]
+frmPassword=User_name & Password 
+cmdOK=Ok
+cmdCancel=Cancel
+Label1=User name:
+Label2=Password:
+chkDefaultRegist=Default
+txtPrompt=Please select User-name first,and input password,then click 'ok'
+
+
+[ModifyPassWord]
+frmModifyPassWord=Modify password
+Label1=User name:
+Label4=Original password:
+Label2=New password:
+Label3=Confirm password:
+Command1=OK
+Command2=Cancel
+
+[frmManage]
+frmManage=Authorization
+cmdAdd=Add
+cmdDel=Delete
+CmdEdit=Edit
+cmdSave=Save
+cmdCancel=Cancel
+
+[frmShowValue]
+SenseClearZero0=Tare
+SenseClearZero1=Tare
+SenseClearZero2=Tare
+SenseClearZero3=Tare
+
+[FrmSelect]
+FrmSelect=Select Language
+Option10=Chinese
+Option11=English
+Check1=Defualt
+Command1=Ok
+Command2=Cancel
+
+[frmHardWare]
+frmHardWare=Hardware
+SSTab0=System Para.
+SSTab1=Displacement Sensor Para.
+SSTab2=Load Senseor Para.
+SSTab3=Extensometer Para.
+SSTab4=Expand Accessory
+SSTab5=COM
+
+SSTab0Label21=Machine Mode:
+SSTab0Label23=Measurement precision:
+SSTab0Label31=Max Speed:
+SSTab0Label24=DTC Model:
+SSTab0Label25=Factory No:
+SSTab0Label26=DTC No:
+SSTab0Label47=DTC Voltage:
+SSTab0chkPosi=Displacement
+SSTab0chkExtn=Extensometer
+SSTab0cmdHardImport=Import hardware para.
+SSTab0cmdMainSave=Save
+SSTab0cmdHardExport=Export hardware para.
+SSTab0Label22=Working space:
+SSTab0optDoubleSpace=Double
+SSTab0optSingleSpaceD= Single  Down
+SSTab0optSingleSpaceU= Single  up
+SSTab0Frame14=Stiffness
+SSTab0Label59=Frame:
+SSTab0Label60=Fixture:
+SSTab0Label61=Sensor:
+
+SSTab1label100=Equipment Name:
+SSTab1Label2=Connection of direction and pulse:
+SSTab1Label27=Wheel diameter:
+SSTab1Label1=Encoder pulse:
+SSTab1Label34=Max space:
+SSTab1Frame6=Calibration information
+SSTab1Label3=Correct coefficient:
+SSTab1cmdPosiSave=Save
+
+SSTab2Label4=Equipment Name:
+SSTab2Label5=Connection of direction and  AD code:
+SSTab2Label7=Normal value:
+SSTab2Label52=Useing value:
+SSTab2Label35=Sensitiveness:
+SSTab2Label6=AD Code:
+SSTab2Label48=(20 thousand-500 thousand)
+SSTab2Frame7=Calibration information
+SSTab2Label8=Correct coefficient:
+SSTab2cmdLoadAdd=Add
+SSTab2cmdLoadDel=Delete
+SSTab2cmdLoadSave=Save
+
+SSTab3Label9=Equipment Name:
+SSTab3Label10=Connection of direction and  AD code:
+SSTab3Label15=Normal value:
+SSTab3Label12=Max deform:
+SSTab3Label37=Sensitiveness:
+SSTab3Label11=ADcode:
+SSTab3Label49=(20 thousand-500 thousand)
+SSTab3Frame9=Calibration information
+SSTab3Label13=Correct coefficient:
+SSTab3cmdExtnAdd=Add
+SSTab3cmdExtnDel=Delete
+SSTab3cmdExtnSave=Save
+
+SSTab4Label18=Equipment Name:
+SSTab4Label29=Channel:
+SSTab4Label30=Unit:
+SSTab4Label33=Normal value:
+SSTab4Label39=Sensitiveness:
+SSTab4Label16=AD code:
+SSTab4Label50=(20 thousand-500 thousand)
+SSTab4Frame8=Calibration information
+SSTab4Label14=Correct coefficient:
+SSTab4cmdExtAdd=Add
+SSTab4cmdExtDel=Delete
+SSTab4cmdExtSave=Save
+
+SSTab5chkComEnabled=Active
+SSTab5Label46=COM:
+SSTab5Label45=String:
+SSTab5Label41=Length:
+SSTab5Label44=Sigin:
+SSTab5Label42=Multiple:
+SSTab5chkDTR=DTR
+SSTab5chkRTS=RTS
+SSTab5Label43=Attention:Please setup by the user's manual of the com advice!
+SSTab5cmdOtherSave=Save
+
+[frmBD]
+frmBD=Calibrate
+TabStrip1=Load
+Label2=Display:
+Label3=Reference:
+Command1=Tare
+Command2=Cal.
+Frame2=Default calibrate
+lblNominal=Normal value:
+lblSensitivity=Sensitiveness:
+cmdDefault=Default cal.
+Frame3=Result
+Label5=Correct coefficient:
+cmdDelBD=Delete
+cmdSaveBD=Save
+TabStrip2=Extensometer
+TabStrip3=Displacement
+TabStrip4=Extend Device
+OptDir0=Compressive
+OptDir1=Tensile
+
+[frmIdentifyDir]
+frmIdentifyDir=Direction judge
+Frame2=Load judge
+Frame2Label4=Steps:
+Frame2Label5=1.Click "Tare".
+Frame2Label11=2.Give a pressure to the load cell and click "Judge"       at the sametime.
+Frame2LoadResult=Result:
+Frame2Command3=Tare
+Frame2Command4=Judge
+Frame3=Extensometer judge
+Frame3Label7=Steps:
+Frame3Label12=1.Click "Tare";
+Frame3Label13=2.Open the extensometer and click "Judge" at the same time.
+Frame3ExtnResult=Result:
+Frame3Command5=Tare
+Frame3Command6=Judge
+Frame1=Displacement judge
+Frame1Label2=Steps:
+Frame1Label1=1.Click "Tare",then make the piston running           upwards;
+Frame1Label10=2.Waiting for a moment, then click "Judge".
+Frame1PosiResult=Result:
+Frame1Command1=Tare
+Frame1Command2=Judge
+Frame4=Expand Accessory judge
+Frame4Label9=Steps:
+Frame4Label6=1.Click "Tare";
+Frame4Label3=2.Give a plus transmogrification to the sensor and          click "Judge" at the same time.
+Frame4StrainResult=Result:
+Frame4Command8=Tare
+Frame4Command7=Judge
+frmIdentifyDirLabel8=Attention:If the direction of the sensor can not be judged,please swop the signal line of sensor or give a right-about transmogrification to the sensor and                  then judge the direction!
+
+[frmCheck]
+frmCheck=Verify
+SSTab0=Load Cell
+SSTab1=Extensometer
+SSTab2=´ó±äÐÎ
+SSTab3=Expand accessory
+SSTab4=Displacement
+cmdPrint=Print
+CmdCheckValue=Check verification record
+CmdCheckCancel=Exit 
+Label8=Capacity:
+Label14=Value:
+Label16=Date:
+
+SSTab0OptDir0=Compress
+SSTab0OptDir1=Tensile
+SSTab0Label1=Display:
+SSTab0Label6=Capacity:
+SSTab0Label9=Del.
+SSTab0Label10=" "
+SSTab0Label23=Steps:
+SSTab0Command5=Read(&S)
+SSTab0Command7=Tare(&C)
+SSTab0cmdCancelLast=Withdraw last action (&U)
+SSTab0CmdAutoLoad=Auto
+SSTab0CmdStop=Stop
+SSTab0CmdOkL=Finish
+SSTab0Label48=Correct coefficient:
+SSTab0cmdLoadCorr=Submit
+
+SSTab1Label18=Display:
+SSTab1Label15=Capacity:
+SSTab1Label12=Del.
+SSTab1Label11=" "
+SSTab1Label24=Steps:
+SSTab1Command10=Read(&S)
+SSTab1Command8=Tare(&C)
+SSTab1cmdCancelLastExt=Withdraw last action (&U)
+SSTab1CmdOKE=Finish
+SSTab1Label49=Correct coefficient:
+SSTab1cmdExtnCorr=Submit
+
+SSTab3Label27=Display:
+SSTab3Label30=Capacity:
+SSTab3Label32=Del.
+SSTab3Label35=" "
+SSTab3Label25=Steps:
+SSTab3Command3=Read(&S)
+SSTab3Command1=Tare(&C)
+SSTab3cmdCancel=Withdraw last action (&U)
+SSTab3CmdOkEx=Finish
+SSTab3Label51=Correct coefficient:
+SSTab3cmdExtCorr=Submit
+
+SSTab4Label43=Display:
+SSTab4Label41=Capacity:
+SSTab4Label40=Del.
+SSTab4Label39=" "
+SSTab4Label38=Steps:
+SSTab4CmdPosi=Read(&S)
+SSTab4CmdPosiClear=Tare(&C)
+SSTab4CmdPosiCancel=Withdraw last action (&U)
+SSTab4cmdAutoPosi=Auto
+SSTab4cmdStopPosi=Stop
+SSTab4CmdPosiOk=Finish
+SSTab4Label50=Correct coefficient:
+SSTab4cmdPosiCorr=Submit
+
+[frmFlash]
+frmFlash=DTC System Parameter
+SSTab0=Load ctrl
+SSTab1=Exten ctrl
+SSTab2=AD Speed and Plus
+SSTab3=Little keyboard speed
+SSTab4=Over loading and  Crashworthy
+SSTab5=Direction.Posi.Exten
+SSTab6=Machine type & Other
+cmdResetDCS=Reposit DTC
+
+SSTab1Label1=Ctrl Mode
+SSTab1optLoadCtrlMode0=Position
+SSTab1optLoadCtrlMode1=Speed
+SSTab1Label2=Keeping Para.
+SSTab1Label3=Para.0
+SSTab1Label4=Para.1
+SSTab1Label5=Para.2
+SSTab1Label48=Para.3
+SSTab1cmdRead0=R
+SSTab1cmdRead1=R
+SSTab1cmdRead2=R
+SSTab1cmdRead3=R
+SSTab1cmdRead4=R
+SSTab1cmdRead5=R
+SSTab1cmdWrite0=W
+SSTab1cmdWrite1=W
+SSTab1cmdWrite2=W
+SSTab1cmdWrite3=W
+SSTab1cmdWrite4=W
+SSTab1cmdWrite5=W
+
+SSTab2Label6=Ctrl Mode
+SSTab2optExtnCtrlMode0=Speed
+SSTab2optExtnCtrlMode1=Position
+SSTab2Label7=Keeping Para.
+SSTab2Label8=Para.0
+SSTab2Label9=Para.1
+SSTab2Label10=Para.2
+SSTab2Label49=Para.3
+SSTab2cmdRead0=R
+SSTab2cmdRead1=R
+SSTab2cmdRead2=R
+SSTab2cmdRead3=R
+SSTab2cmdRead4=R
+SSTab2cmdRead5=R
+SSTab2cmdWrite0=W
+SSTab2cmdWrite1=W
+SSTab2cmdWrite2=W
+SSTab2cmdWrite3=W
+SSTab2cmdWrite4=W
+SSTab2cmdWrite5=W
+
+SSTab3Label11=Load speed
+SSTab3Label12=Exten speed
+SSTab3Label13=Extend1 speed
+SSTab3Label14=Extend2 speed
+SSTab3Label15=Extend3 speed
+SSTab3Label16=Extend4 speed
+SSTab3Label17=Extend5 speed
+SSTab3Label18=Extend6 speed
+SSTab3Label19=Load plus
+SSTab3Label20=Exten plus
+SSTab3Label21=Extend1 pluse
+SSTab3Label22=Extend2 pluse
+SSTab3Label23=Extend3 pluse
+SSTab3Label24=Extend4 pluse
+SSTab3Label25=Extend5 pluse
+SSTab3Label26=Extend6 pluse
+SSTab3cmdRead0=R
+SSTab3cmdRead1=R
+SSTab3cmdRead2=R
+SSTab3cmdRead3=R
+SSTab3cmdRead4=R
+SSTab3cmdRead5=R
+SSTab3cmdRead6=R
+SSTab3cmdRead7=R
+SSTab3cmdRead8=R
+SSTab3cmdRead9=R
+SSTab3cmdRead10=R
+SSTab3cmdRead11=R
+SSTab3cmdRead12=R
+SSTab3cmdRead13=R
+SSTab3cmdRead14=R
+SSTab3cmdRead15=R
+SSTab3cmdWrite0=W
+SSTab3cmdWrite1=W
+SSTab3cmdWrite2=W
+SSTab3cmdWrite3=W
+SSTab3cmdWrite4=W
+SSTab3cmdWrite5=W
+SSTab3cmdWrite6=W
+SSTab3cmdWrite7=W
+SSTab3cmdWrite8=W
+SSTab3cmdWrite9=W
+SSTab3cmdWrite10=W
+SSTab3cmdWrite11=W
+SSTab3cmdWrite12=W
+SSTab3cmdWrite13=W
+SSTab3cmdWrite14=W
+SSTab3cmdWrite15=W
+
+SSTab4Label27=Quickly speed
+SSTab4Label45=keyboard speed
+SSTab4cmdRead0=R
+SSTab4cmdRead1=R
+SSTab4cmdWrite0=W
+SSTab4cmdWrite1=W
+
+SSTab5Label31=Over loading value
+SSTab5Label32=Crashworthy value
+SSTab5Label46=State:
+SSTab5optOverHit0=Stop
+SSTab5optOverHit1=Active
+SSTab5cmdRead0=R
+SSTab5cmdRead1=R
+SSTab5cmdRead2=R
+SSTab5cmdWrite0=W
+SSTab5cmdWrite1=W
+SSTab5cmdWrite2=W
+
+SSTab6Label35=The conversion coefficient of posi and Exten
+SSTab6Label36=Xor value of direction and code(Hex)
+SSTab6cmdRead0=R
+SSTab6cmdRead1=R
+SSTab6cmdWrite0=W
+SSTab6cmdWrite1=W
+
+SSTab7Frame3=Open value of valve
+SSTab7cmdReadOpenValue=R
+SSTab7cmdWriteOpenValue=W
+SSTab7Frame4=Machine type
+SSTab7OpMachineType0=Servo-hydraulic
+SSTab7OpMachineType1=Hydraulic
+SSTab7CmdReadType=R
+SSTab7CmdWriteType=W
+
+[FrmFeHFeL]
+FrmFeHFeL=Judge point of  flase yield
+Frame1=Graphic method
+Label1=Para. A (Range: 2-10  Type: int):
+Label4=Attention: If the curve skid or fluctuate in  part of  elasticity, the value of Para. A should be larger.
+Label3=Para.B(Range: 0.1-0.8):
+Label5=Attention: If the curve is not distinctness and heavy grade,the value or Para. B should be larger.
+Frame2=Rule of three limit method
+Label6=Para.C(Range: 0.1-0.8):
+Label7=Attention: If the curve is not distinctness and heavy grade,the value or Para.C should be larger.
+Command1=Apply
+Command2=Exit
+Label2=Waring:Don't edit the setup freely,otherwise the result maybe wrong!!!
+Label8=The position difference of FeH to FeL>
+Label9=mm   (Range: >0)
+Label12=If the curve isn't skid,you can take the value 0,otherwise you can take the value according as difference of postion but not oversize.
+Label10=The value that FeH is larger then FeL 
+Label11=%    (Range: 0-20)
+Label14=The slope of Feh to Fel   >
+Label13=(Range: >0)
+Command3=Default
+
+
+[frmMadeExtendExpressions]
+frmMadeExtendExpressions=Edit Standard
+Label3=Standard:
+Command2=Del. standard
+Command1=Sandard L.B>>
+Label1=Parameter list:
+Label4=Formula:
+cmdAddLine=Add a line
+cmdDelLine=Del a line
+Label7==
+Label2=Parameter name:
+Label9=Parameter type:
+cmdAddExpression=Add
+cmdDelExpression=Delete
+cmdEditExpression=Edit
+cmdSaveExpression=Save
+cmdCancelExpression=Cancel
+
+[frmModifyTestName]
+frmModifyTestName=Modify test project name
+Label1=Original test project name:
+Label2=New test project name:
+Command1=Apply
+Command2=Cancel
+
+[frmExportTestProj]
+frmExportTestProj=Export test project
+Label2=Test project name:
+Label3=Export test project:
+Import=Export
+Cancel=Cancel
+
+[frmUnitParam]
+frmUnitParam=Unit
+Label16=Type:
+Label13=Unit symbol:
+Label15=Coefficient:
+AddContent=Add
+DelContent=Delete
+EditContent=Edit
+SaveContent=Save
+Cancel=Cancel
+
+[frmDataModify]
+frmDataModify=Data process mode
+Label1=Select standard:
+Label6=Standard name:
+Label2=Parameter name:
+Label5=Para range:
+Label3=Distance:
+cmdAdd=Add
+cmdDel=Delete
+cmdEdit=Edit
+cmdSave=Save
+CmdCancel=Cancel
+
+[frmTestReportTemplate]
+frmTestReportTemplate=Report Template
+Label4=Select test project name:
+Command1=Save
+Command2=Save&&Exit
+Command3=Cancel
+SSTab10=Curve
+cmdProperty=Edit
+Label1=Move speed:
+cmdRevert=Revert
+cmdInitNewTemplate=Initialization     Model
+Frame1=Statistics
+chkStatistic10=Average
+chkStatistic11=Maximum
+chkStatistic12=Minimum
+chkStatistic13=Total
+chkStatistic14=Median
+chkStatistic15=Average deviation
+chkStatistic16=Disproportion rate
+chkStatistic17=Standard deviation
+chkStatistic18=Discrete coefficient
+chkStatistic19=Coefficient of variation
+Frame2=Denominator potion
+optStatiFM0=n
+optStatiFM1=n-1
+chkStatiFMLabel=Mark denominator mode
+
+[frmReportReview]
+frmReportReview=Report Preview
+FrameSetFill=Set X-axis width:
+optSetFillX0=Auto
+optSetFillX1=Handwork
+Label7=About:
+FrameReportCurve=Report curve
+Label47=Y-axis:
+Label41=X-axis:
+cmdApp=Apply
+cmdRevert=Scale Revert
+FrameModi=Data process mode
+chkDataToModify=Allow
+Label1=Decinal digits:
+Label2=Sample  number:
+cmdPrevPage=<<Back
+cmdNextPage=Next>>
+Frame1=Range
+Label3=Page 
+Label5=" "
+Label8=to
+Label6=Page 
+Label4=" "
+Command1=Print
+Command2=Export to Excel
+Command3=Exit
+CmdOKM=Apply
+Frame2=Set axis width
+
+[frmAbout]
+frmAbout=About  PowerTest
+Label2=Copy Right (C) 1997-2007 SANS Corp.
+Command1=Ok
+
+[frmAfterBreak]
+frmAfterBreak=Judge result and parametes at fracture
+lblAfterBreak0=Final gauge lenght:
+lblAfterBreak1=Diameter after fracture:
+lblAfterBreak2=Border after fracture:
+lblAfterBreak3=Width after fracture:
+lblAfterBreak4=Thickness after fracture:
+lblAfterBreak5=Position after rupture:
+lblAfterBreak6=Shape after rupture:
+lblAfterBreak7=Result of bend:
+lblAfterBreak8=Original length:
+lblAfterBreak9=Original weight:
+cmdOK=Ok
+cmdCancel=Input later
+
+[frmExecuteStandard]
+frmExecuteStandard=Standard list
+Text1=Please select standard No. and double-click it.
+CmdExportStand=Export 
+CmdImportStand=Import 
+Command1=Ok
+Command2=Exit
+
+[frmLeaveTime]
+frmLeaveTime=Setup Unloading Time
+Label2=Unload Time(400-5000):
+Label4=MaxLoad:1000kN,Minimum time: 600 ms 
+Label5=MaxLoad:2000kN,Minimum time: 1000 ms 
+Label6=MaxLoad:3000kN,Minimum time: 1600 ms
+Label1=Attention:The unloading time is the time of machine form maxload to zero.Please setup the time carefuly!
+Command1=Save
+
+[frmPageEyebrow]
+Label1=Description:
+cmdFont=Font
+Frame1=Scale
+Label2=X-axis:
+Label3=Y-axis:
+cmdOK=Ok
+cmdApp=Apply
+cmdCancel=Cancel
+cmdRevert=Revert
+
+[frmPhotoInReportDesign]
+frmPhotoInReportDesign=Chart dialogue
+Label2=X-axis:
+Label1=Width:
+Label4=Height:
+chkAllowPrint=Print curve
+cmdOK=Ok
+cmdCancel=Cancel
+cmdApp=Apply
+cmdRevert=Revert
+
+[frmReportFirstInput]
+frmReportFirstInput=Fixed column
+chkSel0=User defined
+chkSel1=User para.
+chkSel2=About Testproject
+chkSel3=About Testing
+ShowBorderFirst=Display form line
+Label7=Row height:
+Label8=Column width:
+Frame1=Scale
+Label21=X-axis:
+Label31=Y-axis:
+cmdAddRow=Add a row
+cmdDelRow=Del a row
+cmdAddCol=Add a column
+cmdDelCol=Del a column
+cmdSelOk=Ok
+cmdSelCancel=Exit
+cmdApp=Apply
+
+[frmReportPageEyeLine]
+frmReportPageEyeLine=Line below header
+Frame2=Choose line type
+OptionLineType0=Real line
+OptionLineType1=Broken line
+Frame1=Scale
+Label2=X-axis:
+Label3=Y-axis:
+cmdOK=Ok
+cmdCancel=Cancel
+cmdApp=Apply
+cmdRevert=Revert
+
+[frmReportSecondHeadInput]
+frmReportSecondHeadInput=Result column
+Frame1=Scale
+Label21=X-axis:
+Label31=Y-axis:
+Label20=Para name:
+chkSel0=User para
+chkSel1=Result para
+Label1=Unit:
+Label22=Suposed specimen number:
+frmSegmentFirst=Row height of column 1
+Label7=Row 1:
+Label4=Row 2:
+cmdColFirstSegmentOver=The end of  first line
+frmSegmentSecond=Row height of column 2
+Label5=Row 1:
+Label6=Row 2:
+cmdColSecondSegmentOver=The end of second line
+frmSegmentThird=Row height of column 3
+Label9=Row 1:
+Label10=Row 2:
+Label11=Devide to
+Label13=column
+ShowBorderSecond=Display form lines
+Label8=Column width
+cmdAddCol=Add a column
+cmdDelCol=Del a column
+cmdInsertCol=Insert a column
+cmdOk=Ok
+cmdCancel=Exit
+cmdApp=Apply
+
+[frmTestProj]
+frmTestProj=Test Project
+SSTab10=Basic Parameter
+SSTab11=Ctrl Mode
+SSTab12=Original Param
+SSTab13=Result Param
+SSTab14=Curve
+SSTab15=Yield Method
+Command2=Save&&Exit 
+cmdSave=Save
+cmdCancel=Exit
+
+Frame5=Select project name
+cmdDelProject=Delete
+Frame6=Test direction
+optActDir0=Tensile
+optActDir1=Compress
+fraShape=Shape
+Label63=Tensile/Compress  /Bend/Cut test mode:
+optShape0=Round
+optShape1=Rectangle
+optShape2=Square
+optShape3=Pipe
+optShape4=Abnormity
+optShape5=Ignore(arc of pipe)
+Label64=Break test mode:
+optShape6=Rectangle
+optShape7=Square
+Frame8=Start condition
+Label8=Entrance load:
+Frame22=Open value:
+chkOpen=Run in Open Ctrl
+Label24=Original Value:
+fraDfmSensor=shift point of extensometer
+chkExtToPosi=Active
+lblExtChaPosi=shift point of extensometer
+chkPause=Halt
+Label2=Halt time:
+Frame24=Method of Rp/Rt
+OptionRp0=Extensomenter
+OptionRp1=Position
+Frame9=Sample Number
+optSampleCount0=Auto
+optSampleCount1=Designate
+Frame4=Select standard
+Frame12=Stop Condition
+chkSetLoad=Defined Load(kN)
+chkSetDeform=Defined Deform(mm)
+chkSetPosi=Defined Stroke(mm)
+ChkOutLoad=Defined outload(kN)
+chkSetLoadDecRate=AttenuationRateOfLoad(%/s)
+Frame7=Return Back
+chkEnableReturn=Return
+Label37=Speed(mm/min):
+Frame23=Arithmetic of yield
+CheckStart=Dynamic display yield
+OptionFeLFeH0=Graphic Method(distinctness yield)
+OptionFeLFeH1=Scale Limit Method(unconspicuous yield)
+Frame29=Test Type
+
+Frame10=Specimen protect
+ChkProject=Active
+Frame27=Sampling setup
+ChkSample=Intervalic sampling
+Label5=Time:
+Frame28=Backup data in real time
+ChkSaveFlag=Active
+Label7=Interval time(s):
+Label68=Target Value:
+lblKeepValue=Keep Value
+
+Frame11=Control Mode
+Label17=Ctrl Mode:
+fra200=Normal Control Mode
+Label16=MoveCtrl:
+lblCtrl=Speed:
+Label43=DestCtrl:
+Label68=Destination:
+//Label69=Direction:
+//opt200Dir0=Up
+//opt200Dir1=Down
+lblKeepValue=Halt:
+
+Fra222=Materials-Tensile: Load£«Pos£«Pos£«down at maximum force
+Label860=Destination:
+Label8612=Pos speed 2:
+Label8613=Shift value for Pos:
+Label8614=Pos speed 1:
+Label8615=forcedly shift value of Pos:
+Label8616=Stress speed:
+
+fra221=Materials-Tensile: Load£«Pos£«Pos
+Label850=Stress speed:
+Label851=Forcedly shift value of Pos:
+Label852=Pos Speed 1:
+Label853=Shift value of Pos:
+Label854=Pos Speed 2:
+
+fra203=Materials-Tensile: Load£«Pos
+Label400=Stress speed:
+Label401=Pos speed:
+Label402=Shift value of Pos:
+Label408=Destination:
+
+fra202=Materials-Tensile: Load£«Ext
+Label120=Stress speed:
+Label121=Shift value of Ext:
+Label122=Strain speed:
+Label123=Ext value over test:
+
+fra201=Materials-Tensile: Load£«Ext£«Pos
+Label620=First sect:  Stress ctrl
+Label621=Forcedly shift value of Ext:
+Label622=Second sect: Stainctrl
+Label623=Shift value for Ext to Pos:
+Label624=Third sect: Pos ctrl
+
+fra199=Materials-Tensile: Load£«Ext£«Down at Maximum froce
+Label130=Stress speed:
+Label131=Forcedly shift value of Ext:
+Label132=Strain speed:
+Label133=Check maximum force:
+Label134=Destination:
+//Label135=Direction:
+//opt199Dir0=Up
+//opt199Dir1=Down
+
+fra198=Materials-Tensile: Load£«Ext£«Halt at maxium force£«Snap
+Label140=Stress speed:
+Label141=Shift value for Ext:
+Label142=Strain speed:
+Label143=Check maxium force:
+Label144=Halt time:
+Label145=Snap speed:
+
+Fra211=Sine Wave Control
+Label71=MoveCtrl:
+Label72=Swing:
+Label73=Frequency:
+Label76=Equal:
+Label78=HalfCycles:
+
+fra216=Trapezia Wave Control
+Label60=MoveCtrl:
+Label61=Swing:
+Label62=Frequency:
+Label63=Equal:
+Label64=Flat roof time:
+Label65=HalfCycles:
+Command3=Add
+cmdEditStep=Edit
+cmdDecStep=Delete
+cmdSaveStep=Ok
+cmdCancelStep=Cancel
+
+Frame16=Original param
+Label42=Parameter name:
+Label50=Default:
+Label45=Unit:
+Label51=Default value:
+cmdAddUserParm=Add
+cmdEditUserParm=Edit
+cmdDelUserParm=Delete
+cmdUpdateUserParm=Ok
+cmdCancelUserParm=Cancel
+
+Frame21=Result param
+Label52=Parameter name:
+Label53=Default:
+Label1=Unit
+Label54=Upper limit:
+Label55=Lower limit:
+cmdAddResuParm=Add
+cmdEditResuParm=Edit
+cmdDelResuParm=Delete
+cmdUpdateResuParm=Ok
+Command1=Cancel
+
+Frame14=Main Curve and print
+Label47=Y Axis:
+Label41=X Axis:
+Frame15=First Curve
+Label57=Y Axis:
+Label56=X Axis:
+Frame17=Second Curve
+Label58=Y Axis:
+Label59=X Axis:
+Frame1=Third Curve
+Label611=Y Axis:
+Label610=X Axis:
+Frame20=Unit option
+Label480=Load
+Label481=Deform
+Label482=Stress
+Label483=Expand 1
+Label484=Expand 2
+Label485=Expand 3
+Label486=Expand 4
+Label487=Expand 5
+Label488=Expand 6
+Label489=Time
+
+FrmPicture=Graphic method
+Label700=Para. A (Range: 2-10  Type: int):
+Label701=Attention: If the curve skid or fluctuate in  part of  elasticity, the value of Para. A should be larger.
+Label702=Para.B(Range: 0.1-0.8):
+Label703=Attention: If the curve is not distinctness and heavy grade,the value or Para. B should be larger.
+Label704=The position difference of FeH to FeL>
+Label705=mm   (Range: >0)
+Label706=Attention:If the curve isn't skid,you can take the value 0,otherwise you can take the value according as difference of postion but not                     oversize.
+Label707=The slope of Feh to Fel   >
+Label708=(Range: >0)
+Frame26=Rule of three limit method
+Label709=Para.C(Range: 0.1-0.8):
+Label7010=Attention: If the curve is not distinctness and heavy grade,the value or Para.C should be larger.
+CmdDefault=Default
+
+
+[frmPrintCurve]
+mnuPrint=Print
+subPrint=To Printer...
+subImage=To Picture...
+munOrientation=Direction
+subOrientation0=Vertical
+subOrientation1=Horizontal
+mnuExit=Exit
+
+[frmTongZhou]
+frmTongZhou=Coaxiality checking assistant
+Label17=Machine normal value:
+Label15=Speed:
+Label22=Destination:
+Label1=Load1:
+Label3=Load2£º
+Label5=Deform1:
+Label7==Last Deform1:
+Label9=Deform2:
+Label11=Last Deform2:
+Label13=Coaxiality:
+cmdTest=Start
+
+[frmLoadPram]
+frmLoadPram=LoadCrtl parameter setup
+Frame4=Sample speed
+Label3=232 Parm:
+Option10=All
+Option11=1/2
+Option12=1/4
+Option13=1/8
+Label7=170 Parm:
+Command4=R
+Command10=W
+
+Frame1=Frequency of quivery signal
+Label6=234 Parm:
+Command1=Send
+Label8=171 Parm:
+Command6=R
+Command7=W
+
+Frame2=Swing of quivery signal
+Label10=235 Parm:
+Command2=Send
+Label9=172 Parm:
+Command8=R
+Command9=W
+
+Frame5=Differential coefficient(8-128)
+Command11=R
+Command12=W
+
+Frame3=Little keyboard
+Check1=Taboo little keyboard
+Command17=R
+Command18=W
+
+Frame6=The open value before Test(-32760-32760)
+Command13=R
+Command14=W
+
+Frame7=The load code value before Test(0-65536)
+Command15=R
+Command16=W
+
+Frame8=Halt time(Unit:S)
+Command5=R
+Command3=W
+
+[Netconfig-frmMain]
+frmMain=PowerTest Network Interface Configuration
+Frame1=Interface State
+optVersion0=Single
+optVersion1=Network
+Frame2=Interface Mode
+optInterface0=WANCE
+optInterface1=SanH2.0
+optInterface2=SanH3.0
+optInterface3=Diamond
+optInterface4=Deyang
+optInterface5=Fust
+cmdConfig0=Config.....
+cmdConfig1=Config.....
+cmdConfig2=Config.....
+cmdConfig3=Config.....
+cmdConfig4=Config.....
+cmdConfig5=Config.....
+DBGrid1=Operator-- Initially manage
+DBGrid2=Shape of fracture--Initially manage
+DBGrid3=Bending result-- Initially manage
+DBGrid4=Test project list tabl--Initially manage
+CmdSave=Save
+CmdCancel=Exit
+
+[Netconfig-frmConfig]
+frmConfig=Configuration.....
+Label10=Name:
+Label11=Login Path:
+Label12=Download Path:
+Label13=Upload Path:
+Label14=Server Path:
+Label15=Password:
+Label16=Attention:Please config the network parameter realistically.If you want not to               validate the parameter from network,please set the login path empty.
+Label17=Server Db Name:
+cmdView=Browse
+cmdViewD=Browse
+cmdViewU=Browse
+cmdClear=Clear
+cmdClearD=Clear
+cmdClearU=Clear
+Command1=Apply
+chkInput=Download test parameter from network
+chkOutput=Result upload to network
+ChkAuto=Auto

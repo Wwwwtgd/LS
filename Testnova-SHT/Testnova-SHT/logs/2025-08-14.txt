@@ -1,0 +1,25 @@
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+DCS USB Driver 2.0
+D:\Testnova-SHT\Testnova-SHT.exe
+16:11:15.610  [DllMain@Usbdll]			Loading Usbdll v3.6.2.0_20170330
+16:11:15.610  [ClearLogs@Usbdll]		Enter thread process.
+16:11:15.730  [ClearLogs@Usbdll]		Exit thread process.
+16:11:15.930  [OpenDevice@Usbdll]		OpenDevice succeed.
+16:11:16.930  [LoadDllBD_Load@Usbdll]		1 (63510, 95.106452)
+16:11:16.930  [LoadDllBD_Load@Usbdll]		2 (227011, 50095.106)
+16:11:16.930  [LoadDllBD_Load@Usbdll]		3 (390048, 100095.11)
+16:11:16.930  [LoadDllBD_Load@Usbdll]		4 (1691924, 500095.11)
+16:11:16.930  [LoadDllBD_Posi@Usbdll]		1 (2180882, -134.5)
+16:11:16.930  [LoadDllBD_Posi@Usbdll]		2 (2191622, 0)
+16:11:16.930  [LoadDllBD_Extn@Usbdll]		1 (-1329881, -5)
+16:11:16.930  [LoadDllBD_Extn@Usbdll]		2 (-395436, 0)
+16:11:17.930  [Read@Usbdll]			Enter thread process.
+16:11:17.930  [Notify@Usbdll]			Enter thread process.
+16:11:17.930  [Send@Usbdll]			Enter thread process.
+16:11:17.930  [SetHotKey@Usbdll]		Enter thread process.
+16:11:17.930  [InitDCS@Usbdll]			Init DCS succeed.
+16:11:17.930  [Read@Usbdll]			Read succeed.
+16:11:18.030  [OnLine@Usbdll]			Online succeed.
+16:11:18.070  [ParseIn@Usbdll]			Param. 130 is 0x40010000.
+16:11:18.570  [Send@Usbdll]			EnterFlash
+16:11:18.910  [Send@Usbdll]			ExitFlash
